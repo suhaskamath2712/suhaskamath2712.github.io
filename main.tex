@@ -11,12 +11,17 @@
 \usepackage{fancyhdr}
 \usepackage[english]{babel}
 \usepackage{tabularx}
+\usepackage{booktabs}
 \usepackage{comment}
-\input{glyphtounicode}
+\usepackage{iftex}
+
+\ifPDFTeX
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
 
 % Font options
 \usepackage[T1]{fontenc}
-% \usepackage[default]{lato} % If you want a sans-serif font, uncomment this
 
 \pagestyle{fancy}
 \fancyhf{} % clear all header and footer fields
@@ -39,8 +44,8 @@
 
 % Sections formatting
 \titleformat{\section}{
-  \vspace{-4pt}\scshape\raggedright\large
-}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+  \vspace{-3pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-4pt}]
 
 % Custom commands
 \newcommand{\resumeItem}[1]{
@@ -67,10 +72,11 @@
 \newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
 
 \renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
 
 \newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
-\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.15in]}
 \newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
 
 %-------------------------------------------
@@ -80,40 +86,177 @@
 
 %----------HEADER----------
 \begin{center}
-    \textbf{\Huge \scshape Suhas Kamath} \\ \vspace{1pt}
-    \small +91-8310235211 $|$ \href{mailto:suhaskamath672@gmail.com}{\underline{suhaskamath672@gmail.com}}  $|$
-    \href{mailto:suhaskamath@iisc.ac.in}{\underline{suhaskamath@iisc.ac.in}} \\ \vspace{1pt}
-    \href{https://suhaskamath2712.github.io/}{\underline{suhaskamath2712.github.io}} $|$
-    \href{https://github.com/suhaskamath2712}{\underline{GitHub}} $|$
-    \href{https://www.linkedin.com/in/suhas-kamath-4472b1215/}{\underline{LinkedIn}}
+    \textbf{\Huge \scshape Suhas Kamath} \\ \vspace{2pt}
+    \small Computational and Data Sciences $|$ Indian Institute of Science \\ \vspace{2pt}
+    \small +91-8310235211 $|$ \href{mailto:suhaskamath672@gmail.com}{\underline{suhaskamath672@gmail.com}} $|$
+    \href{mailto:suhaskamath@iisc.ac.in}{\underline{suhaskamath@iisc.ac.in}} $|$
+    \href{https://suhaskamath2712.github.io/}{\underline{suhaskamath2712.github.io}}
 \end{center}
 
-%-----------SUMMARY-----------
-\section{Summary}
-  \small{M. Tech (Computational \& Data Science) student studying at Indian Institute of Science, Bengaluru. My work focuses on Databases and Query Optimization.}
-  \vspace{5pt}
+%-----------ACADEMIC PROFILE-----------
+\section{Academic Profile}
+\vspace{2pt}
+\begin{center}
+\small
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lllr@{}}
+  \textbf{Qualification} & \textbf{Score} & \textbf{Institution} & \textbf{Year} \\
+  \midrule
+  Computational and Data Sciences & 8.5 CGPA / 10 & Indian Institute of Science & 2027 \\
+  Masters in Computer Applications (MCA) & 8.38 CGPA / 10 & University of Mysore & 2025 \\
+  Bachelor of Technology - Computer Systems \& Networking & 80.20\% / 100 & Curtin University Malaysia & 2023 \\
+  Class XII (Secondary Education) & 82.70\% & Riam Institute of Technology & 2019 \\
+  Class X (Secondary Education) & 86.20\% & Private Candidate & 2018 \\
+  \bottomrule
+\end{tabular*}
+\end{center}
+\vspace{-6pt}
 
-%-----------EDUCATION-----------
-\section{Education}
-  \resumeSubHeadingListStart
-    \resumeSubheading
-      {Indian Institute of Science}{Bengaluru, Karnataka}
-      {Master of Technology - Computational \& Data Science}{July 2025 -- June 2027}
-  \resumeSubHeadingListEnd
-  
-  \resumeSubHeadingListStart
-    \resumeSubheading
-      {University of Mysore}{Mysore, Karnataka}
-      {Master of Computer Applications}{February 2023 -- May 2025}
-  \resumeSubHeadingListEnd
-  
-  \resumeSubHeadingListStart
-    \resumeSubheading
-      {Curtin University}{Perth, Western Australia}
-      {Bachelor of Technology - Computer Systems \& Networking}{February 2020 -- January 2023}
-  \resumeSubHeadingListEnd
+%-----------COURSES-----------
+\section{Courses}
+\vspace{1pt}
+\begin{center}
+\small
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}ll@{}}
+  $\bullet$ Database Management Systems [9] (2025) & $\bullet$ Scalable Systems for Data Science [9] (2026) \\
+  $\bullet$ Introduction to Scalable Systems [9] (2025) & $\bullet$ Topics in Database Systems [9] (2026) \\
+  $\bullet$ Introduction to Data Science [8] (2025) & $\bullet$ Natural Language Processing [8] (2026) \\
+\end{tabular*}
+\end{center}
+\vspace{-6pt}
 
-%-----------EXPERIENCE-----------
+%-----------SKILLS-----------
+\section{Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Programming}{: Java, Python, C/C++, SQL} \\
+     \textbf{Technologies}{: PostgreSQL, pgvector, PyTorch, TensorFlow, Apache Spark, Kafka, Delta Lake, XGBoost, SHAP, Hadoop, Airflow, DeepSpeed, MPI, Apache Calcite, Pandas, NumPy} \\
+     \textbf{Tools \& Frameworks}{: Git/GitHub, Docker, LangGraph, Postman, Jupyter Notebooks, Microsoft Visual Studio} \\
+     \textbf{Theory}{: Databases, Distributed Systems, Machine Learning, Natural Language Processing, Time Series Forecasting, Formal Methods, Computer Architecture, Algorithms}
+    }}
+ \end{itemize}
+\vspace{-6pt}
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{PARITY: Query Plan Equivalence with LLMs}}{}
+          \resumeItemListStart
+            \resumeItem{Developed an agentic Java-based program using Apache Calcite to soundly prove SQL query equivalence for complex queries, addressing a classically undecidable problem.}
+            \resumeItem{Formalized query plan canonicalization and symbolic invariant validation, preventing semantic regressions in automated database rewrites.}
+          \resumeItemListEnd
+          
+      \resumeProjectHeading
+          {\textbf{Distributed LLM Training}}{}
+          \resumeItemListStart
+            \resumeItem{Trained an LLM using DeepSpeed ZeRO memory optimization and PyTorch Distributed Data Parallel (DDP); orchestrated distributed tokenization across Apache Spark and Hadoop clusters.}
+            \resumeItem{Engineered a distributed data preprocessing pipeline in Apache Spark over HDFS, transforming raw WARC archives via broadcast domain filtering, FastText language identification, and MinHash LSH deduplication.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Financial Fraud Detection \& Intelligent Decisioning Platform}}{}
+          \resumeItemListStart
+            \resumeItem{Engineered an end-to-end fraud platform for extreme class imbalance, combining Kohonen SOMs for zero-day anomaly detection and Siamese networks via Contrastive Loss.}
+            \resumeItem{Trained cost-sensitive XGBoost with dollarized cost-utility threshold optimization and generated auditable TreeSHAP decision reasoning.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Hybrid Enterprise RAG Engine with pgvector \& LangGraph}}{}
+          \resumeItemListStart
+            \resumeItem{Fused dense vector search in PostgreSQL (pgvector HNSW) and BM25 keyword rankings via Reciprocal Rank Fusion (RRF); built an agentic LangGraph reflection loop with query rewriting and citation verification.}
+            \resumeItem{Used it to generate a small chatbot that explains the IISc Student Information Handbook.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Medallion Lakehouse with PySpark \& Delta Lake}}{}
+          \resumeItemListStart
+            \resumeItem{Engineered a 3-tier lakehouse (Bronze $\rightarrow$ Silver $\rightarrow$ Gold) with PySpark and Delta Lake; implemented atomic upserts and Time Travel for zero-downtime point-in-time recovery.}
+            \resumeItem{Used it to store events on a e-commerce website for business analysis.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Payment Volume \& Settlement Forecasting with SARIMAX \& Prophet}}{}
+          \resumeItemListStart
+            \resumeItem{Built an econometric forecasting pipeline based on actual UPI data sourced from RBI using SARIMAX and Meta Prophet with calendar and holiday exogenous regressors, evaluating ADF/KPSS stationarity and computing 95\% prediction bounds.}
+          \resumeItemListEnd
+
+      \newpage % Balanced two-page transition
+
+      \resumeProjectHeading
+          {\textbf{Name Prediction by Character-Level Language Modelling}}{}
+          \resumeItemListStart
+            \resumeItem{Built character-level language models for text generation and sequence probability estimation.}
+            \resumeItem{Implemented classical N-gram models with Laplace smoothing to resolve zero-frequency sparsity.}
+            \resumeItem{Developed Feedforward Neural LMs and multi-layer LSTM Recurrent LMs from scratch in PyTorch.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Text Classification}}{}
+          \resumeItemListStart
+            \resumeItem{Implemented Word2Vec Skip-Gram with Negative Sampling from scratch in PyTorch.}
+            \resumeItem{Built and compared generative (Multinomial Naive Bayes with additive smoothing) and discriminative classifiers (Bag-of-Words and dense embedding pooling).}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Vision Transformer}}{}
+          \resumeItemListStart
+            \resumeItem{Implemented a ViT from scratch for image classification, including scaled dot-product and multi-head self-attention with positional encoding.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Class-Imbalanced Deep Medical Vision}}{}
+          \resumeItemListStart
+            \resumeItem{Designed a transfer learning pipeline for fine-tuning a pretrained model for diabetic retinopathy grading.}
+            \resumeItem{Implemented multi-class Focal Loss from scratch to mitigate extreme majority-class bias, penalising misclassifications across distant severity grades.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Parallel Sparse Matrix-Vector Multiplication}}{}
+          \resumeItemListStart
+            \resumeItem{Implemented distributed-memory CSR SpMV in C/C++ using MPI with collective file I/O; partitioned rows via non-blocking communication to analyse scaling limits.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Parallel K-Means Clustering}}{}
+          \resumeItemListStart
+            \resumeItem{Parallelised K-Means in C/C++ using OpenMP with thread-safe atomic reductions; profiled static vs.\ dynamic loop scheduling and mitigated cache-line false sharing via thread-local buffers.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{QPostgres}}{}
+          \resumeItemListStart
+            \resumeItem{Modified PostgreSQL engine planner and executor internals to intercept physical query plans and evaluate cardinality estimation error using the Q-Error metric across multi-join queries.}
+            \resumeItem{Instrumented plan-tree cost models and query execution memory contexts to profile estimation skew across complex multi-join benchmarks.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{PGPyramid}}{}
+          \resumeItemListStart
+            \resumeItem{Implemented the high-dimensional Pyramid index (Berchtold et al.) from scratch in C as a dynamic PostgreSQL extension for multi-dimensional range and point queries.}
+            \resumeItem{Engineered geometric transformation mapping $d$-dimensional data to 1D B-tree keys, optimizing page-level access and reducing disk I/O overhead.}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+\vspace{-5pt}
+
+%-----------PUBLICATIONS-----------
+\section{Publications}
+  \resumeItemListStart
+    \resumeItem{\textbf{PARITY: Plan-based Proofs for Query Rewrite Fidelity}. S.~Kamath, J.~R.~Haritsa, and H.~Doraiswamy \emph{[In Preparation for ACM SIGMOD 2027]}}
+  \resumeItemListEnd
+\vspace{-5pt}
+
+%-----------ACHIEVEMENTS-----------
+\section{Achievements}
+  \resumeItemListStart
+    \resumeItem{\textbf{GATE CSE 2025}: AIR 139 (99.92 percentile)}
+    \resumeItem{\textbf{Lead Volunteer}, ACM SIGMOD/PODS 2026, Bengaluru}
+    \resumeItem{\textbf{Web Chair}, IISc ACM Student Chapter (2026--present)}
+    \resumeItem{\textbf{Volunteer}, Systems for Machine Learning Workshop 2.0, IISc}
+    \resumeItem{\textbf{Designer}, Official IISc 2026 Calendar}
+  \resumeItemListEnd
+
+\begin{comment}
+%-----------PREVIOUS EXPERIENCE (Preserved for Work-Ex focused variants)-----------
 \section{Experience}
   \resumeSubHeadingListStart
 
@@ -145,127 +288,6 @@ interactive database for recording status of company's equipment.}
       \resumeItemListEnd
 
   \resumeSubHeadingListEnd
-
-%-----------PROJECTS-----------
-\section{Projects}
-    \resumeSubHeadingListStart
-      \resumeProjectHeading
-          {\textbf{Query Plan Equivalence using LLM} $|$ \emph{\href{https://github.com/suhaskamath2712/E0261_P11}{\underline{View Code}}}}{}
-          \resumeItemListStart
-            \resumeItem{Developed a Java-based program to semantically equate two query plans using Large Language Models (LLMs).}
-            \resumeItem{Completed as part of the E0261 course project.}
-          \resumeItemListEnd
-          
-      \resumeProjectHeading
-          {\textbf{QPostgres} $|$ \emph{\href{https://github.com/suhaskamath2712/qpostgres}{\underline{View Code}}}}{}
-          \resumeItemListStart
-            \resumeItem{Modified PostgreSQL to support the Q-Error histogram, as developed by Moerkotte et. al.}
-          \resumeItemListEnd
-
-      \resumeProjectHeading
-          {\textbf{PG\_Pyramid} $|$ \emph{\href{https://github.com/suhaskamath2712/pg_pyramid}{\underline{View Code}}}}{}
-          \resumeItemListStart
-            \resumeItem{Created a pyramid indexing extension for PostgreSQL based on the paper by Berchtold et. al.}
-          \resumeItemListEnd
-
-      \resumeProjectHeading
-          {\textbf{LLM Training Pipeline}}{}
-          \resumeItemListStart
-            \resumeItem{Developed a Python-based program using Apache Spark for preprocessing and DeepSpeed for distributed training of Large Language Models.}
-            \resumeItem{Completed as part of the DS256 course project.}
-          \resumeItemListEnd
-
-      \resumeProjectHeading
-          {\textbf{Parallelised K-Means Clustering} $|$ \emph{\href{https://github.com/suhaskamath2712/ISS_Assignment/tree/main/OpenMP}{\underline{View Code}}}}{}
-          \resumeItemListStart
-            \resumeItem{Implemented parallelised K-Means clustering using OpenMP.}
-            \resumeItem{Completed as part of the DS221 course project.}
-          \resumeItemListEnd
-
-      \resumeProjectHeading
-          {\textbf{Parallel Matrix-Vector Multiplication} $|$ \emph{\href{https://github.com/suhaskamath2712/ISS_Assignment/tree/main/MPI}{\underline{View Code}}}}{}
-          \resumeItemListStart
-            \resumeItem{Implemented parallel matrix-vector multiplication using MPI.}
-            \resumeItem{Completed as part of the DS221 course project.}
-          \resumeItemListEnd
-    \resumeSubHeadingListEnd
-
-%-----------EXTRACURRICULARS-----------
-\section{Extracurricular Activities}
-    \resumeSubHeadingListStart
-      \resumeProjectHeading
-          {\textbf{Lead Volunteer, ACM SIGMOD/PODS 2026} $|$ \emph{\href{https://2026.sigmod.org/}{\underline{Website}}}}{}
-          \resumeItemListStart
-            \resumeItem{Served as the lead volunteer for the ACM SIGMOD/PODS 2026 conference.}
-          \resumeItemListEnd
-
-      \resumeProjectHeading
-          {\textbf{IISc Calendar 2026 Designer} $|$ \emph{\href{https://www.linkedin.com/posts/institution-innovation-council-iic-iisc\_iic-calendar-designs-ugcPost-7414228156267700224-qsvM?utm\_source=share\&utm\_medium=member\_desktop\&rcm=ACoAADZTrDcB0Xc3ZBalmQDPo8MAmC64FkrdKAU}{\underline{LinkedIn}}}}{}
-          \resumeItemListStart
-            \resumeItem{Designed the official Institution's Innovation Council (IIC) calendar for the Indian Institute of Science for the year 2026.}
-          \resumeItemListEnd
-    \resumeSubHeadingListEnd
-
-\begin{comment}
-%-----------PROJECTS-----------
-\section{Projects}
-    \resumeSubHeadingListStart
-      \resumeProjectHeading
-          {\textbf{Voeux} $|$ \emph{\href{https://google.com}{\underline{Live}}}}{}
-          \resumeItemListStart
-            \resumeItem{Created and launched a cross-device wallpaper download platform with \textbf{Next.js}, providing smooth navigation.}
-            \resumeItem{Deployed secure authentication mechanisms with \textbf{JWT} and \textbf{NextAuth.js}, cutting login issues by 25\%.}
-            \resumeItem{Curated a collection of high-quality wallpapers with new additions every 2 weeks to increase user engagement.}
-            \resumeItem{Automated a web scraping pipeline with \textbf{Python}, \textbf{Selenium} and \textbf{MongoDB}, reducing manual work by 90\%.}
-          \resumeItemListEnd
-          
-      \resumeProjectHeading
-          {\textbf{aSnippets} $|$ \emph{\href{https://google.com}{\underline{Live on Firefox store}}}}{}
-          \resumeItemListStart
-            \resumeItem{Introduced a \textbf{Chrome extension} enabling users to add, organize, and store text snippets, enhancing workflow.}
-            \resumeItem{Leveraged \textbf{Manifest V3} for service workers and synchronized storage, resulting in a 30\% performance boost.}
-            \resumeItem{Crafted user interfaces with \textbf{React} and \textbf{Tailwind CSS}, leveraging \textbf{TypeScript} for improved code reliability.}
-            \resumeItem{Revamped application state management through \textbf{Redux Toolkit}, enhancing application performance by 20\%.}
-          \resumeItemListEnd
-          
-      \resumeProjectHeading
-          {\textbf{Game Matrix} $|$ \emph{\href{https://google.com}{\underline{Live}}} $|$ \emph{\href{https://github.com}{\underline{Github}}}}{}
-          \resumeItemListStart
-            \resumeItem{Launched an online platform that recommends similar games to users from a collection of over \textbf{20,000} titles.}
-            \resumeItem{Achieved 80\% faster response time by markedly improving ML models and refining output generation processes.}
-            \resumeItem{Constructed frontend interfaces using \textbf{Vue} and \textbf{Tailwind CSS} to create interactive and user-friendly designs.}
-            \resumeItem{Elevated API performance by 20\% through refactoring backend built with \textbf{Python}, \textbf{Flask}, and \textbf{PostgreSQL}.}
-          \resumeItemListEnd
-    \resumeSubHeadingListEnd
-
-    %-----------ACHIEVEMENTS-----------
-    \section{Achievements}
-     \begin{itemize}[leftmargin=0.15in, label={}]
-        \small{\item{
-         \textbf{LeetCode}: Solved 550+ coding problems, covering diverse data structures and algorithmic concepts. \hfill \href{https://leetcode.com}{\underline{Profile}} \\
-         \textbf{CodeForces}: Achieved highest online contest rating of 978 and solved over 100 programming problems. \hfill \href{https://codeforces.com}{\underline{Profile}}
-        }}
-     \end{itemize}
-    
-    %-----------CERTIFICATIONS-----------
-    \section{Certifications}
-     \begin{itemize}[leftmargin=0.15in, label={}]
-        \small{\item{
-         \textbf{Coursera}: Finished the complete Machine Learning Specialization on Coursera \hfill \href{https://coursera.org}{\underline{Certificate}}
-        }}
-     \end{itemize}
 \end{comment}
-
-%-----------TECHNICAL SKILLS-----------
-\section{Technical Skills}
- \begin{itemize}[leftmargin=0.15in, label={}]
-    \small{\item{
-     \textbf{Languages}{: C/C++, Java, Python, HTML/CSS, SQL} \\
-     \textbf{Libraries \& Frameworks}{: Numpy, Pandas, Matplotlib, Apache Spark, DeepSpeed, OpenMP, MPI} \\
-     \textbf{Developer Tools}{: Microsoft Visual Studio, Jupyter Notebooks, Pycharm, Postman, Git/Github} \\
-     \textbf{IT Constructs}{: Operating Systems, Data Structures and Algorithms, Database Management Systems (PostgreSQL)}\\
-     \textbf{All Mainframe Technologies}{: COBOL, CICS, DB2, JCL, Easytrieves, Enndevor}
-    }}
- \end{itemize}
 
 \end{document}

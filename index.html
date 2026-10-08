@@ -18,7 +18,6 @@
                 <div class="logo">Suhas Kamath</div>
                 <ul class="nav-links">
                     <li><a href="#about">About</a></li>
-                    <!--<li><a href="#research">Research and Interests</a></li>-->
                     <li><a href="#projects">Projects</a></li>
                     <li><a href="#extracurriculars">Extracurriculars</a></li>
                     <li><a href="#contact">Contact</a></li>
@@ -52,11 +51,17 @@
         <section id="about">
             <h2>About Me</h2>
             <p>
-                Hello! I am a M. Tech (Computational & Data Science) student studying at Indian Institute of Science, Bengaluru. 
-                My work focuses on Databases and Query Optimization.
+                Hello! I am a M. Tech (Computational & Data Science) student studying at Indian Institute of Science, Bengaluru.
+                My work focuses on Databases and Query Optimization. I am currently working on <strong>PARITY</strong>, which proves
+                that query rewrites are correct by checking that their query plans are equivalent, with Prof. Jayant R. Haritsa
+                and Harish Doraiswamy.
+                I am also interested in distributed systems, scalable data processing and machine learning.
+            </p>
+            <p style="margin-top: 15px;">
+                I secured an All India Rank of <strong>139</strong> (99.92 percentile) in GATE CSE 2025.
             </p>
         </section>
-        
+
         <!--
         <section id="research">
             <h2>Research Interests</h2>
@@ -73,33 +78,65 @@
             <h2>Projects</h2>
             <div class="grid-list">
                 <div class="card">
-                    <h3>Query Plan Equivalence using LLM</h3>
-                    <p>Developed a Java-based program to semantically equate two query plans using Large Language Models (LLMs). Completed as part of the E0261 course project.</p>
+                    <h3>PARITY: Query Plan Equivalence with LLMs</h3>
+                    <p>Developed an agentic, Java-based program built on Apache Calcite that soundly proves SQL query equivalence for complex queries. In general, deciding whether two queries are equivalent is undecidable. PARITY canonicalizes query plans and checks symbolic invariants, so automated database rewrites cannot quietly change what a query means.</p>
                     <a href="https://github.com/suhaskamath2712/E0261_P11">View Code &rarr;</a>
                 </div>
                 <div class="card">
                     <h3>QPostgres</h3>
-                    <p>Modified PostgreSQL to support the Q-Error histogram, as developed by Moerkotte et. al.</p>
+                    <p>Modified PostgreSQL's planner and executor to capture physical query plans and measure cardinality estimation error with the Q-Error metric across multi-join queries. Instrumented plan-tree cost models and query execution memory contexts to see where estimates go wrong on complex multi-join benchmarks.</p>
                     <a href="https://github.com/suhaskamath2712/qpostgres">View Code &rarr;</a>
                 </div>
                 <div class="card">
-                    <h3>PG_Pyramid</h3>
-                    <p>Created a pyramid indexing extension for PostgreSQL based on the paper by Berchtold et. al.</p>
+                    <h3>PGPyramid</h3>
+                    <p>Implemented the high-dimensional Pyramid index (Berchtold et al.) from scratch in C as a dynamic PostgreSQL extension for multi-dimensional range and point queries. It maps d-dimensional data to 1D B-tree keys, which cuts page accesses and disk I/O.</p>
                     <a href="https://github.com/suhaskamath2712/pg_pyramid">View Code &rarr;</a>
                 </div>
                 <div class="card">
-                    <h3>LLM Training Pipeline</h3>
-                    <p>Developed a Python-based program using Apache Spark for preprocessing and DeepSpeed for distributed training of Large Language Models. Completed as part of the DS256 course project.</p>
+                    <h3>Distributed LLM Training</h3>
+                    <p>Trained an LLM with DeepSpeed ZeRO memory optimization and PyTorch Distributed Data Parallel (DDP). Built the preprocessing pipeline in Apache Spark over HDFS: it filters raw WARC archives by domain using a broadcast list, identifies languages with FastText and removes near-duplicates with MinHash LSH. Tokenization was also distributed across Spark and Hadoop clusters.</p>
                 </div>
                 <div class="card">
-                    <h3>Parallelised K-Means Clustering</h3>
-                    <p>Implemented parallelised K-Means clustering using OpenMP. Completed as part of the DS221 course project.</p>
-                    <a href="https://github.com/suhaskamath2712/ISS_Assignment/tree/main/OpenMP">View Code &rarr;</a>
+                    <h3>Financial Fraud Detection &amp; Decisioning Platform</h3>
+                    <p>Built an end-to-end fraud detection platform for highly imbalanced data. Kohonen SOMs flag new kinds of fraud as anomalies, and Siamese networks trained with contrastive loss learn what fraud looks like. A cost-sensitive XGBoost model picks its decision threshold by expected dollar cost, and TreeSHAP explains each decision for auditing.</p>
                 </div>
                 <div class="card">
-                    <h3>Parallel Matrix-Vector Multiplication</h3>
-                    <p>Implemented parallel matrix-vector multiplication using MPI. Completed as part of the DS221 course project.</p>
+                    <h3>Hybrid Enterprise RAG Engine</h3>
+                    <p>Combined dense vector search in PostgreSQL (pgvector HNSW) with BM25 keyword ranking using Reciprocal Rank Fusion. Added an agentic LangGraph loop that rewrites queries and checks citations, and used it to build a chatbot that answers questions about the IISc Student Information Handbook.</p>
+                </div>
+                <div class="card">
+                    <h3>Medallion Lakehouse with PySpark &amp; Delta Lake</h3>
+                    <p>Built a 3-tier (Bronze &rarr; Silver &rarr; Gold) lakehouse with PySpark and Delta Lake that stores e-commerce events for business analysis. It uses atomic upserts, and Delta Lake Time Travel lets it restore any earlier state without downtime.</p>
+                </div>
+                <div class="card">
+                    <h3>Payment Volume &amp; Settlement Forecasting</h3>
+                    <p>Forecast UPI payment volumes from RBI data with SARIMAX and Meta Prophet, using calendar and holiday features as extra inputs. Checked stationarity with ADF and KPSS tests and computed 95% prediction intervals.</p>
+                </div>
+                <div class="card">
+                    <h3>Character-Level Name Prediction</h3>
+                    <p>Built character-level language models for text generation and sequence probability estimation. They include N-gram models with Laplace smoothing, plus feedforward and multi-layer LSTM language models written from scratch in PyTorch.</p>
+                </div>
+                <div class="card">
+                    <h3>Text Classification</h3>
+                    <p>Implemented Word2Vec Skip-Gram with Negative Sampling from scratch in PyTorch. Compared a generative classifier (Multinomial Naive Bayes) with discriminative ones (Bag-of-Words and pooled dense embeddings).</p>
+                </div>
+                <div class="card">
+                    <h3>Vision Transformer</h3>
+                    <p>Implemented a Vision Transformer from scratch for image classification, including scaled dot-product attention, multi-head self-attention and positional encoding.</p>
+                </div>
+                <div class="card">
+                    <h3>Class-Imbalanced Deep Medical Vision</h3>
+                    <p>Fine-tuned a pretrained model to grade diabetic retinopathy. Wrote a multi-class Focal Loss from scratch so the model is not biased toward the most common grade, with larger penalties for predictions that are several severity grades off.</p>
+                </div>
+                <div class="card">
+                    <h3>Parallel Sparse Matrix-Vector Multiplication</h3>
+                    <p>Implemented distributed-memory CSR SpMV in C/C++ with MPI and collective file I/O. Split rows across processes with non-blocking communication and measured where scaling stops improving.</p>
                     <a href="https://github.com/suhaskamath2712/ISS_Assignment/tree/main/MPI">View Code &rarr;</a>
+                </div>
+                <div class="card">
+                    <h3>Parallel K-Means Clustering</h3>
+                    <p>Parallelized K-Means in C/C++ with OpenMP using thread-safe atomic reductions. Compared static and dynamic loop scheduling, and used thread-local buffers to avoid false sharing.</p>
+                    <a href="https://github.com/suhaskamath2712/ISS_Assignment/tree/main/OpenMP">View Code &rarr;</a>
                 </div>
             </div>
         </section>
@@ -113,6 +150,13 @@
                     <div style="display: flex; gap: 15px; margin-top: auto; flex-wrap: wrap;">
                         <a href="https://2026.sigmod.org/" target="_blank">View Website &rarr;</a>
                         <a href="SIGMOD_26/sigmod.html">Read Experience &rarr;</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Web Chair, IISc ACM Student Chapter</h3>
+                    <p>Serving as the Web Chair of the IISc ACM Student Chapter since 2026, managing the chapter's website.</p>
+                    <div style="display: flex; gap: 15px; margin-top: auto; flex-wrap: wrap;">
+                        <a href="https://iisc.acm.org/" target="_blank">View Website &rarr;</a>
                     </div>
                 </div>
                 <div class="card">
