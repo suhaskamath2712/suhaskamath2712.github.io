@@ -1,0 +1,305 @@
+\documentclass[a4paper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{booktabs}
+\usepackage{comment}
+\usepackage{iftex}
+\usepackage{graphicx}
+
+\ifPDFTeX
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+
+% Font options
+\usepackage[T1]{fontenc}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-3pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-4pt}]
+
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.15in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADER----------
+\noindent
+\begin{minipage}[c]{0.84\textwidth}
+\begin{center}
+    \textbf{\Huge \scshape Suhas Kamath} \\ \vspace{2pt}
+    \small Computational and Data Sciences $|$ Indian Institute of Science \\ \vspace{2pt}
+    \small +91-8310235211 $|$
+    \href{mailto:suhaskamath672@gmail.com}{\underline{suhaskamath672@gmail.com}} $|$
+    \href{mailto:suhaskamath@iisc.ac.in}{\underline{suhaskamath@iisc.ac.in}} \\ \vspace{2pt}
+    \href{https://suhaskamath2712.github.io/}{\underline{suhaskamath2712.github.io}}
+\end{center}
+\end{minipage}%
+\hfill
+\begin{minipage}[c]{0.13\textwidth}
+\raggedleft
+\includegraphics[width=\linewidth]{Passport_Size_Image.jpg}
+\end{minipage}
+\vspace{-4pt}
+
+%-----------ACADEMIC PROFILE-----------
+\section{Academic Profile}
+\vspace{2pt}
+\begin{center}
+\small
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lllr@{}}
+  \textbf{Qualification} & \textbf{Score} & \textbf{Institution} & \textbf{Year} \\
+  \midrule
+  Computational and Data Sciences & 8.9 CGPA / 10 & Indian Institute of Science & 2027 \\
+  Masters in Computer Applications (MCA) & 8.38 CGPA / 10 & University of Mysore & 2025 \\
+  Bachelor of Technology - Computer Systems \& Networking & 80.20\% / 100 & Curtin University Malaysia & 2023 \\
+  Class XII (Secondary Education) & 82.70\% & Riam Institute of Technology & 2019 \\
+  Class X (Secondary Education) & 86.20\% & Private Candidate & 2018 \\
+  \bottomrule
+\end{tabular*}
+\end{center}
+\vspace{-6pt}
+
+%-----------COURSES-----------
+\section{Courses}
+\vspace{1pt}
+\begin{center}
+\small
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}ll@{}}
+  $\bullet$ Database Management Systems [9] (2025) & $\bullet$ Scalable Systems for Data Science [9] (2026) \\
+  $\bullet$ Introduction to Scalable Systems [9] (2025) & $\bullet$ Topics in Database Systems [9] (2026) \\
+  $\bullet$ Introduction to Data Science [8] (2025) & $\bullet$ Natural Language Processing [8] (2026) \\
+  $\bullet$ Introduction to Machine Learning [9] (2026) & \\
+\end{tabular*}
+\end{center}
+\vspace{-6pt}
+
+%-----------SKILLS-----------
+\section{Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Programming}{: Java, Python, C/C++, SQL} \\
+     \textbf{Technologies}{: PostgreSQL, pgvector, PyTorch, TensorFlow, Apache Spark, Kafka, Delta Lake, XGBoost, SHAP, Hadoop, Airflow, DeepSpeed, MPI, Apache Calcite, Pandas, NumPy} \\
+     \textbf{Tools \& Frameworks}{: Git/GitHub, Docker, LangGraph, Postman, Jupyter Notebooks, Microsoft Visual Studio} \\
+     \textbf{Theory}{: Databases, Distributed Systems, Machine Learning, Natural Language Processing, Time Series Forecasting, Formal Methods, Computer Architecture, Algorithms}
+    }}
+ \end{itemize}
+\vspace{-6pt}
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{PARITY: Query Plan Equivalence with LLMs}}{}
+          \resumeItemListStart
+            \resumeItem{Developed an agentic Java-based program using Apache Calcite to soundly prove SQL query equivalence for complex queries, addressing a classically undecidable problem.}
+            \resumeItem{Formalized query plan canonicalization and symbolic invariant validation, preventing semantic regressions in automated database rewrites.}
+          \resumeItemListEnd
+          
+      \resumeProjectHeading
+          {\textbf{Distributed LLM Training}}{}
+          \resumeItemListStart
+            \resumeItem{Trained an LLM using DeepSpeed ZeRO memory optimization and PyTorch Distributed Data Parallel (DDP); orchestrated distributed tokenization across Apache Spark and Hadoop clusters.}
+            \resumeItem{Engineered a distributed data preprocessing pipeline in Apache Spark over HDFS, transforming raw WARC archives via broadcast domain filtering, FastText language identification, and MinHash LSH deduplication.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Financial Fraud Detection \& Intelligent Decisioning Platform}}{}
+          \resumeItemListStart
+            \resumeItem{Engineered an end-to-end fraud platform for extreme class imbalance, combining Kohonen SOMs for zero-day anomaly detection and Siamese networks via Contrastive Loss.}
+            \resumeItem{Trained cost-sensitive XGBoost with dollarized cost-utility threshold optimization and generated auditable TreeSHAP decision reasoning.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Hybrid Enterprise RAG Engine with pgvector \& LangGraph}}{}
+          \resumeItemListStart
+            \resumeItem{Fused dense vector search in PostgreSQL (pgvector HNSW) and BM25 keyword rankings via Reciprocal Rank Fusion (RRF); built an agentic LangGraph reflection loop with query rewriting and citation verification.}
+            \resumeItem{Used it to generate a small chatbot that explains the IISc Student Information Handbook.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Medallion Lakehouse with PySpark \& Delta Lake}}{}
+          \resumeItemListStart
+            \resumeItem{Engineered a 3-tier lakehouse (Bronze $\rightarrow$ Silver $\rightarrow$ Gold) with PySpark and Delta Lake; implemented atomic upserts and Time Travel for zero-downtime point-in-time recovery.}
+            \resumeItem{Used it to store events on a e-commerce website for business analysis.}
+          \resumeItemListEnd
+
+      \newpage
+      \resumeProjectHeading
+          {\textbf{Payment Volume \& Settlement Forecasting with SARIMAX \& Prophet}}{}
+          \resumeItemListStart
+            \resumeItem{Built an econometric forecasting pipeline based on actual UPI data sourced from RBI using SARIMAX and Meta Prophet with calendar and holiday exogenous regressors, evaluating ADF/KPSS stationarity and computing 95\% prediction bounds.}
+          \resumeItemListEnd
+
+
+      \resumeProjectHeading
+          {\textbf{Name Prediction by Character-Level Language Modelling}}{}
+          \resumeItemListStart
+            \resumeItem{Built character-level language models for text generation and sequence probability estimation.}
+            \resumeItem{Implemented classical N-gram models with Laplace smoothing to resolve zero-frequency sparsity.}
+            \resumeItem{Developed Feedforward Neural LMs and multi-layer LSTM Recurrent LMs from scratch in PyTorch.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Text Classification}}{}
+          \resumeItemListStart
+            \resumeItem{Implemented Word2Vec Skip-Gram with Negative Sampling from scratch in PyTorch.}
+            \resumeItem{Built and compared generative (Multinomial Naive Bayes with additive smoothing) and discriminative classifiers (Bag-of-Words and dense embedding pooling).}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Vision Transformer}}{}
+          \resumeItemListStart
+            \resumeItem{Implemented a ViT from scratch for image classification, including scaled dot-product and multi-head self-attention with positional encoding.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Class-Imbalanced Deep Medical Vision}}{}
+          \resumeItemListStart
+            \resumeItem{Designed a transfer learning pipeline for fine-tuning a pretrained model for diabetic retinopathy grading.}
+            \resumeItem{Implemented multi-class Focal Loss from scratch to mitigate extreme majority-class bias, penalising misclassifications across distant severity grades.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Parallel Sparse Matrix-Vector Multiplication}}{}
+          \resumeItemListStart
+            \resumeItem{Implemented distributed-memory CSR SpMV in C/C++ using MPI with collective file I/O; partitioned rows via non-blocking communication to analyse scaling limits.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Parallel K-Means Clustering}}{}
+          \resumeItemListStart
+            \resumeItem{Parallelised K-Means in C/C++ using OpenMP with thread-safe atomic reductions; profiled static vs.\ dynamic loop scheduling and mitigated cache-line false sharing via thread-local buffers.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{QPostgres}}{}
+          \resumeItemListStart
+            \resumeItem{Modified PostgreSQL engine planner and executor internals to intercept physical query plans and evaluate cardinality estimation error using the Q-Error metric across multi-join queries.}
+            \resumeItem{Instrumented plan-tree cost models and query execution memory contexts to profile estimation skew across complex multi-join benchmarks.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{PGPyramid}}{}
+          \resumeItemListStart
+            \resumeItem{Implemented the high-dimensional Pyramid index (Berchtold et al.) from scratch in C as a dynamic PostgreSQL extension for multi-dimensional range and point queries.}
+            \resumeItem{Engineered geometric transformation mapping $d$-dimensional data to 1D B-tree keys, optimizing page-level access and reducing disk I/O overhead.}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+\vspace{-5pt}
+
+%-----------PUBLICATIONS-----------
+\section{Publications}
+  \resumeItemListStart
+    \resumeItem{\textbf{PARITY: Plan-based Proofs for Query Rewrite Fidelity}. S.~Kamath, J.~R.~Haritsa, and H.~Doraiswamy \emph{[In Preparation for ACM SIGMOD 2027]}}
+  \resumeItemListEnd
+\vspace{-5pt}
+
+%-----------ACHIEVEMENTS-----------
+\section{Achievements}
+  \resumeItemListStart
+    \resumeItem{\textbf{GATE CSE 2025}: AIR 139 (99.92 percentile)}
+    \resumeItem{\textbf{Lead Volunteer}, ACM SIGMOD/PODS 2026, Bengaluru}
+    \resumeItem{\textbf{Web Chair}, IISc ACM Student Chapter (2026--present)}
+    \resumeItem{\textbf{Volunteer}, Systems for Machine Learning Workshop 2.0, IISc}
+    \resumeItem{\textbf{Designer}, Official IISc 2026 Calendar}
+  \resumeItemListEnd
+
+\begin{comment}
+%-----------PREVIOUS EXPERIENCE (Preserved for Work-Ex focused variants)-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Technical Content Writer}{April 2023 -- August 2023}
+      {}{Freelance}
+      \resumeItemListStart
+        \resumeItem{Wrote web articles on various Java libraries, including Spring Boot and Hibernate.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {DevOps Intern}{November 2021 -- February 2022}
+      {Invantest Sdn. Bhd.}{Penang, Malaysia}
+      \resumeItemListStart
+        \resumeItem{Automated installation of application using automation software such as Ansible.}
+        \resumeItem{Worked with shell scripting and task scheduling in Linux CLI-based systems.}
+        \resumeItem{Hosted a self-maintained instance of GitLab.}
+        \resumeItem{Hosted an instance of Ansible Tower (Ansible AWX).}
+        \resumeItem{Worked with Docker and Kubernetes.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Kinsajasa Sdn. Bhd.}{December 2020 -- February 2021}
+      {}{Malaysia}
+      \resumeItemListStart
+        \resumeItem{Learnt Visual Basic for Excel (VBA).}
+        \resumeItem{Programmed a Microsoft Excel Workbook using macros to make it into an
+interactive database for recording status of company's equipment.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+\end{comment}
+
+\end{document}
